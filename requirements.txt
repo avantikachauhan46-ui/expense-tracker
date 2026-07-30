@@ -1,0 +1,12 @@
+# Personal Expense Tracker
+#
+# This project intentionally uses ONLY the Python standard library
+# (tkinter, csv, datetime, os, logging, dataclasses) so it runs
+# out-of-the-box on any machine with Python 3.9+ and no pip installs.
+#
+# No external dependencies are required.
+#
+# Note for Linux users: tkinter is not always bundled with Python by
+# default. If you get "ModuleNotFoundError: No module named 'tkinter'",
+# install it via your package manager, e.g.:
+#   sudo apt install python3-tk
